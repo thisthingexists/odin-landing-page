@@ -1,0 +1,193 @@
+body {
+    margin: 0px;
+}
+/*HERO SECTION START */
+.hero {
+    background-color: #1F2937;
+}
+
+.hero-upper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    color: #F9FAF8;
+}
+
+.navbar ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-decoration: none;
+    list-style-type: none;
+    gap: 16px;
+    margin: 0px;
+    padding: 0px;
+}
+
+.hero-second {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    color: #F9FAF8;
+}
+.header-logo {
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 450px;
+    gap: 10px;
+}
+#hero-bold-text {
+    font-weight: 900;
+    font-size: 48px;
+}
+#hero-small-text {
+    font-size: 18px;
+    color: #E5E7EB
+}
+#su1 {
+    padding: 12px 48px; 
+    border-radius: 8px;        
+    background-color: #2563eb; 
+    color: white;              
+    border: 3px solid #2563eb;              
+    font-size: 16px;
+    cursor: pointer;
+}
+#tiger {
+    padding: 25px;
+}
+
+/*HERO SECTION END */
+
+/* PARROT CARD START */
+
+.photo-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: wheat;
+    padding: 10px;
+}
+.cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.cards .card img {
+    border: 3px solid #f6e938;
+    border-radius: 10px;
+}
+
+#card-title {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+/* PARROT SECTION ENDS */
+
+/* QUOTE SECTION STARTS */
+
+.quote {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #E5E7EB;
+    padding: 100px 200px 100px 200px;
+}
+
+#written,
+#writer {
+    display: flex;
+    flex-direction: column;
+}
+
+#written {
+    align-self: flex-start;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+#writer {
+    align-self: flex-end;
+    font-weight: 900;
+    font-size: 18px;
+}
+
+/* PARROT SECTION ENDS */
+
+/* CALL TO ACTION STARTS */
+
+.quote-outer-box {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    background-color: wheat;
+    padding: 30px;
+}
+
+.cta {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: #3882F6;
+    padding: 45px 180px 45px 180px;
+    gap: 150px;
+    border-radius: 10px;
+}
+
+#cta-heading {
+    font-size: 30px;
+    color: #F9FAF8;
+}
+#cta-text {
+    font-size: 18px;
+    color: #F9FAF8;
+}
+
+#su2 {
+    padding: 12px 48px; 
+    border-radius: 8px;        
+    background-color: #2563eb; 
+    color: white;              
+    border: 3px solid currentColor;              
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* CALL TO ACTION ENDS HERE */
+
+/* FOOTER STARTS HERE */
+
+
+.footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: #1F2937;
+    color:#E5E7EB;
+    padding: 30px;
+}
